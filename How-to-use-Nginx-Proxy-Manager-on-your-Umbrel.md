@@ -9,7 +9,7 @@ Certain apps in Umbrel (like BTCPay Server) require HTTPS and do not work withou
 
 ## Create a Proxy Host Example:
 
-> <u>_Prerequisite_</u>: SSL certificate will have to be created before the Proxy Host creation. Since, in our case, Port 80 is not handled by NPM, use the DNS  challenge method to request a SSL certificate.
+> <u>_Prerequisite_</u>: SSL certificate will have to be created before the Proxy Host creation. Since, in our case, Port 80 is not handled by NPM, use the **DNS challenge** method to request a SSL certificate.
 
 Lets say you want to expose the Jellyfin over the internet over HTTPS on the url `jellyfin.my.domain`, which uses Port 8086. To do what just use your umbrel hostname as shown in the example: 
 
