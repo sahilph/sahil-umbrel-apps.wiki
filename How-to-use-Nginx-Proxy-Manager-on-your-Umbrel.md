@@ -4,12 +4,12 @@ Certain apps in Umbrel (like BTCPay Server) require HTTPS and do not work withou
 
 > ⚠️ Please take care while exposing apps to the internet.
   
-> ⚠️ Note: Since Port 80 is used my Umbrel itself, it will not be handled by Nginx Proxy Manager. Hence do not to forward Port 80 from your router. Only forward Port 443.⚠️
+> ⚠️ Note: This app listen on ports 40080 and 40443. In order to make the apps proxied by NPM accessible from internet, users need to port forward 80 to 40080 and 443 to 40443 on their router.⚠️
 
 
 ## Create a Proxy Host Example:
 
-> <u>_Prerequisite_</u>: SSL certificate will have to be created before the Proxy Host creation. Since, in our case, Port 80 is not handled by NPM, use the **DNS challenge** method to request a SSL certificate.
+> <u>_Prerequisite_</u>: SSL certificate will have to be created before the Proxy Host creation.
 
 Lets say you want to expose the Jellyfin over the internet over HTTPS on the url `jellyfin.my.domain`, which uses Port 8086. To do what just use your umbrel hostname as shown in the example: 
 
